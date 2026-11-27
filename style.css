@@ -1,0 +1,202 @@
+.cuerpo1{
+   background-image: url(fondo.png);
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+.cuerpo2{
+    background-image: url(fondo2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.cuerpo3{
+    background-color: #0c2042;
+}
+.fondo4{
+    width: 90vw;
+    height: 98%;
+    padding: 20px;
+    margin: 2vw;
+    border-radius: 20px;
+    background-color: #24374c;
+    box-shadow: 5px 5px 10px #244f80;
+}
+.nombre{
+    margin: 20px;
+    color: aliceblue;
+}
+.nombre2{
+    background-color: #0c2042;
+    border: 2px solid #24374c;
+    border-radius: 10px;
+    color: aliceblue;
+}
+.contenedor1{
+    background-color: #0c2042;
+    box-shadow:5px 5px 10px #244f80;
+    width: 60vw;
+    height: 60vh;
+    border-radius: 20px;
+    margin-left:20vw;
+    margin-top: 10vw;
+    display: flex;
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contenedor2{
+    background-color: #24374c;
+    box-shadow: 5px 5px 10px #244f80 ;
+    padding: 20px;
+    border-radius: 10px;
+}
+.contenedor3{
+    background-color: #0c2042;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px #244f80;
+    width: 40vw;
+    height: 50vh;
+    text-align: center;
+    margin-top: 10vw;
+    margin-left: 10vw;
+    color: aliceblue;
+}
+.cuerpo2{
+    background-color: #0c2042;
+}
+.boton{
+    background-color: #24374c;
+    border: 2px double #244f80;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.boton:hover{
+    background-color: #244f80;
+    border: 2px double #0c2042;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.caja1{
+    margin: 5vw;
+}
+.caja{
+    margin: 5vw;
+}
+.cuerpo{
+    background-color:#2d3250 ;
+}
+h1{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: aliceblue;
+}
+.contenedor{
+   width: 80vw;
+   background-color:#424769;
+   background: linear-gradient(white, white) top left, linear-gradient(white, white) top right, linear-gradient(white,white) bottom left, linear-gradient(white, white) bottom right;
+   background-size: 40px 2px, 40px 2px, 40px 2px, 40px 2px;
+   background-repeat: no-repeat;
+   padding: 10px;
+
+}
+.blanco{
+    color: #fff;
+}
+.imagen{   
+ display: flex;
+}
+img{
+    border-radius: 10px;
+}
+#fondo2{
+    background-image:url(albert1.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo3{
+    background-image:url(alexander.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo4{
+    background-image:url(charles.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo5{
+    background-image:url(isaac.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo6{
+    background-image:url(marie.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo7{
+    background-image:url(nikola.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo8{
+    background-image:url(antonie.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo9{
+    background-image:url(gregor.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:top; 
+    border-radius: 10px;
+}
+#fondo10{
+    background-image:url(galileo.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo11{
+    background-image:url(stephen.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom; 
+    border-radius: 10px;
+}
+#fondo12 {
+    background-image:url(nicolas.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center; 
+    border-radius: 10px;   
+}
+#fondo13{
+    background-image:url(edward.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center; 
+    border-radius: 10px;
+}
+.correcta{
+   
+    background-color: rgba(144, 238, 144, 0.397);
+    padding: 5px;
+    border-radius: 5px;
+}
